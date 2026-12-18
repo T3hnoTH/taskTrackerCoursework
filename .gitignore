@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+[Bb]in/
+[Oo]bj/
+
+# Node / Vite
+node_modules/
+dist/
+*.local
